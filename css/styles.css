@@ -1,0 +1,26 @@
+:root{
+  --bg:#0f0f10;
+  --card:#1e1e21;
+  --muted:#bdbdbd;
+  --accent:#ff2a7c;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:#fff}
+.app{max-width:980px;margin:20px auto;padding:18px}
+header h1{margin:0 0 6px;font-size:22px}
+header p{margin:0 0 12px;color:var(--muted)}
+.controls{background:var(--card);padding:12px;border-radius:10px;display:grid;gap:10px}
+.files{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.files label{display:flex;gap:8px;align-items:center}
+.sliders{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.buttons{display:flex;gap:12px}
+button{background:var(--accent);border:none;color:#fff;padding:8px 12px;border-radius:8px;cursor:pointer}
+button[disabled]{opacity:0.5;cursor:not-allowed}
+.preview{display:flex;justify-content:center;margin-top:16px}
+canvas{background:#000;border-radius:8px;max-width:100%;box-shadow:0 12px 30px rgba(0,0,0,0.6);}
+
+/* small devices tweaks */
+@media (max-width:600px){
+  .files,.sliders{flex-direction:column;align-items:stretch}
+  button{width:100%}
+}
